@@ -1,0 +1,17 @@
+{
+    "name": "hazzzn-moda-urbana",
+    "version": "1.0.0",
+    "description": "Sitio web de Hazzzn con diseño glitch y productos urbanos",
+    "main": "index.html",
+    "scripts": {
+      "start": "live-server",
+      "build": "echo \"No build script yet\""
+    },
+    "keywords": ["hazzzn", "moda", "urbana", "glitch"],
+    "author": "Fabricio Hans Chanca Salazar",
+    "license": "MIT",
+    "devDependencies": {
+      "live-server": "^1.2.2"
+    }
+  }
+  
